@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>EHAT SOLUTIONS UGANDA LIMITED | Accounting Consultancy - Nakawa</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="css/style.css"></head>
+<body class="bg-white">
+<header class="fixed w-full z-50 bg-[#0A2F6B] text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 h-[72px] flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3"><img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=100&h=100&fit=crop" class="w-11 h-11 rounded-full object-cover border-2 border-sky-400"><div><p class="font-black text-[17px] leading-none">E.H.A.T. SOLUTIONS UG</p><p class="text-[10px] text-sky-300 tracking-widest">ACCOUNTING CONSULTANCY FIRM</p></div></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium items-center"><a href="index.html" class="text-sky-400 font-bold">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="training.html">Training</a><a href="tax.html">Tax</a><a href="contact.html">Contact</a><span id="customPagesNav" class="flex gap-6"></span></nav>
+    <a href="tel:+256706642913" class="bg-white/10 px-3 py-2 rounded-full text-sm">📞 0706 642913</a>
+  </div>
+</header>
+<!-- Mobile hamburger -->
+<button id="menu-btn" class="md:hidden text-2xl px-3">☰</button>
+<!-- Mobile menu -->
+<div id="mobile-menu" class="hidden md:hidden flex-col bg-white p-4 space-y-3 absolute top-[70px] left-0 w-full shadow-lg z-50">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="tax.html">Tax</a>
+  <a href="training.html">Training</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click', function(){
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+</script>
+<!-- HERO WITH BACKGROUND PHOTO + HOVER -->
+<section class="pt-[72px] bg-[#0A2F6B] text-white relative overflow-hidden hero-banner banner-tax">
+  <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center relative">
+    <div>
+      <span class="bg-sky-500 text-xs font-bold px-3 py-1 rounded-full">📍 NAKAWA, KAMPALA • SINCE 2018</span>
+      <h1 id="heroTitle" class="text-4xl md:text-6xl font-black leading-[1.05] mt-4">Your Numbers,<br><span class="text-sky-400">Our Priority</span></h1>
+      <p id="heroSubtitle" class="mt-5 text-slate-300 text-lg">Enhancing the capacity for quality accounting and tax management services in Uganda. Bookkeeping, Tax, Audit, Training & URSB Services.</p>
+      <div class="flex flex-wrap gap-3 mt-7"><a href="contact.html" class="bg-[#00A8E8] px-6 py-3 rounded-full font-bold">Get Free Consultation →</a><a href="training.html" class="bg-white text-[#0A2F6B] px-6 py-3 rounded-full font-bold">View Training (4 Weeks)</a></div>
+      <div class="flex gap-4 mt-6"><img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=100&q=80" class="w-12 h-12 rounded-full object-cover border-2 border-white"><div><p class="text-sm font-bold">Trusted by 500+ Businesses</p><p class="text-xs text-sky-300">SMEs, Schools, NGOs, SACCOs in Kampala</p></div></div>
+    </div>
+    <div class="bg-white text-slate-800 rounded-[24px] p-6 shadow-2xl">
+      <div class="flex gap-3"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=200&q=80" class="w-16 h-16 rounded-2xl object-cover"><div><h3 class="font-black text-xl">Request a Callback</h3><p class="text-sm text-slate-500">Reply within 30 mins (8am-6pm)</p></div></div>
+      <form class="leadForm mt-5 space-y-3"><input required class="fName w-full border p-3 rounded-xl" placeholder="Your Full Name"><input required class="fPhone w-full border p-3 rounded-xl" placeholder="Phone e.g. 0706642913"><select class="fService w-full border p-3 rounded-xl"><option>Tax Filing</option><option>Bookkeeping</option><option>Computerized Accounting Training</option><option>Tax Management Training</option><option>URSB Registration</option><option>Audit</option></select><textarea class="fMsg w-full border p-3 rounded-xl" rows="2" placeholder="Tell us about your business..."></textarea><button class="w-full bg-[#0A2F6B] text-white py-3 rounded-xl font-bold">Request Callback →</button><p class="formSuccess hidden bg-green-50 border border-green-200 p-3 rounded-xl text-green-700 font-bold text-sm">Thank you! Redirecting to WhatsApp...</p></form>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO STRIP -->
+<section class="max-w-7xl mx-auto px-4 py-8"><div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80" class="h-36 w-full object-cover rounded-2xl"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80" class="h-36 w-full object-cover rounded-2xl"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400&q=80" class="h-36 w-full object-cover rounded-2xl"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=400&q=80" class="h-36 w-full object-cover rounded-2xl">
+</div></section>
+
+<!-- SERVICES WITH HOVER IMAGES -->
+<section class="max-w-7xl mx-auto px-4 py-8">
+  <div class="flex justify-between items-end"><div><h2 class="text-3xl font-black text-[#0A2F6B]">Our Services — Hover to Preview</h2><p class="text-slate-500">Quality accounting and tax management</p></div><a href="services.html" class="font-bold text-sky-600">View All →</a></div>
+  <div class="grid md:grid-cols-3 gap-5 mt-8">
+    <a href="services.html" class="service-card border rounded-2xl p-0 overflow-hidden block"><div class="bg-img" style="background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80')"></div><div class="content p-6"><div class="h-32 rounded-xl overflow-hidden mb-4"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" class="w-full h-full object-cover"></div><h3 class="font-bold text-lg">📊 Bookkeeping & Reporting</h3><p class="text-slate-600 text-sm mt-2">Book keeping, financial reporting, payroll, reconciliations.</p><p class="text-sky-600 font-bold text-sm mt-2">From UGX 150,000/mo →</p></div></a>
+    <a href="tax.html" class="service-card border rounded-2xl p-0 overflow-hidden block"><div class="bg-img" style="background-image:url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80')"></div><div class="content p-6"><div class="h-32 rounded-xl overflow-hidden mb-4"><img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80" class="w-full h-full object-cover"></div><h3 class="font-bold text-lg">🧾 URA Tax Services</h3><p class="text-slate-600 text-sm mt-2">PAYE, VAT, Rental Tax, EFRIS, Tax Audit, Objections.</p><p class="text-sky-600 font-bold text-sm mt-2">From UGX 100,000 →</p></div></a>
+    <a href="training.html" class="service-card border rounded-2xl p-0 overflow-hidden block"><div class="bg-img" style="background-image:url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80')"></div><div class="content p-6"><div class="h-32 rounded-xl overflow-hidden mb-4"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80" class="w-full h-full object-cover"></div><h3 class="font-bold text-lg">🎓 Training & Internship</h3><p class="text-slate-600 text-sm mt-2">QuickBooks, Tally, Sage, Xero, Tax Training + Certificate.</p><p class="text-sky-600 font-bold text-sm mt-2">Affordable & Negotiable →</p></div></a>
+  </div>
+</section>
+
+<!-- EVENTS ON LANDING PAGE -->
+<section class="max-w-7xl mx-auto px-4 py-10">
+  <h2 class="text-3xl font-black text-[#0A2F6B]">📅 Upcoming Events & Intakes</h2><p class="text-slate-500">Join us in Nakawa — Free & Paid sessions</p>
+  <div class="grid md:grid-cols-3 gap-5 mt-6">
+    <div class="bg-white border rounded-3xl overflow-hidden shadow hover:shadow-xl transition"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" class="h-40 w-full object-cover"><div class="p-5"><span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded-full">FREE ENTRY • DEC 6, 2026</span><h3 class="font-bold text-lg mt-2">Free URA Tax Clinic — EFRIS & VAT</h3><p class="text-sm text-slate-600 mt-1">Learn EFRIS invoicing, VAT filing, common URA mistakes. Nakawa Office, 10am-1pm.</p><div class="flex gap-2 mt-4"><a href="https://wa.me/256706642913?text=I want to attend Tax Clinic Dec 6" class="bg-[#0A2F6B] text-white px-4 py-2 rounded-full text-sm font-bold flex-1 text-center">Reserve Seat</a><span class="bg-slate-100 px-3 py-2 rounded-full text-sm">42/50 left</span></div></div></div>
+    <div class="bg-white border rounded-3xl overflow-hidden shadow hover:shadow-xl transition"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" class="h-40 w-full object-cover"><div class="p-5"><span class="bg-amber-100 text-amber-700 text-xs font-bold px-2 py-1 rounded-full">NEW INTAKE • DEC 8, 2026</span><h3 class="font-bold text-lg mt-2">Computerized Accounting Bootcamp</h3><p class="text-sm text-slate-600 mt-1">4 Weeks: QuickBooks + Tally + Sage + Excel. Certificate + Internship + Free Installation.</p><div class="flex gap-2 mt-4"><a href="training.html" class="bg-[#00A8E8] text-white px-4 py-2 rounded-full text-sm font-bold flex-1 text-center">Enroll Now</a><span class="bg-slate-100 px-3 py-2 rounded-full text-sm">UGX Negotiable</span></div></div></div>
+    <div class="bg-white border rounded-3xl overflow-hidden shadow hover:shadow-xl transition"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&q=80" class="h-40 w-full object-cover"><div class="p-5"><span class="bg-sky-100 text-sky-700 text-xs font-bold px-2 py-1 rounded-full">WORKSHOP • DEC 13, 2026</span><h3 class="font-bold text-lg mt-2">SME Bookkeeping Masterclass</h3><p class="text-sm text-slate-600 mt-1">For shop owners, schools & SACCOs: How to keep clean books that banks love.</p><div class="flex gap-2 mt-4"><a href="contact.html" class="bg-[#0A2F6B] text-white px-4 py-2 rounded-full text-sm font-bold flex-1 text-center">Book Slot</a><span class="bg-slate-100 px-3 py-2 rounded-full text-sm">Sat 9am</span></div></div></div>
+  </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="max-w-7xl mx-auto px-4 pb-16"><div class="bg-[#0A2F6B] text-white rounded-[28px] overflow-hidden grid md:grid-cols-2 hero-banner banner-about"><div class="p-8"><h3 class="text-2xl md:text-3xl font-black">About E.H.A.T. Solutions</h3><p class="text-slate-300 mt-3">We are a Ugandan accounting consultancy in Nakawa, enhancing capacity for quality accounting and tax management. From small shops to NGOs, we make numbers simple.</p><div class="flex gap-6 mt-5"><div><p class="text-2xl font-black">500+</p><p class="text-xs text-sky-300">Clients</p></div><div><p class="text-2xl font-black">8+</p><p class="text-xs text-sky-300">Years</p></div><div><p class="text-2xl font-black">4.9/5</p><p class="text-xs text-sky-300">Rating</p></div></div><a href="about.html" class="inline-block bg-white text-[#0A2F6B] px-6 py-3 rounded-full font-bold mt-6">Read Our Story →</a></div><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80" class="w-full h-full object-cover min-h-[280px]"></div></section>
+
+<footer class="bg-slate-950 text-slate-400 py-10 text-center text-sm"><p class="font-bold text-white text-base">E.H.A.T. SOLUTIONS UG — ACCOUNTING CONSULTANCY FIRM</p><p class="mt-1">Nakawa, Kampala • 0787566675 / 0706642913 • ehatsolugltd@gmail.com</p><div class="flex justify-center gap-4 mt-3"><a href="about.html">About</a><a href="services.html">Services</a><a href="training.html">Training</a><a href="tax.html">Tax</a><a href="contact.html">Contact</a></div><p class="mt-3">© 2026 EHAT SOLUTIONS UGANDA LIMITED</p></footer>
+<a href="https://wa.me/256706642913" class="whatsapp-float">💬</a><script src="js/main.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+<script src="js/firebase.js"></script>
+  <!-- PASTE SCRIPT HERE -->
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', function(){
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+      document.getElementById('mobile-menu').classList.toggle('flex');
+    });
+  </script>
+</body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Tax Services - EHAT SOLUTIONS</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="fixed w-full z-50 bg-[#0A2F6B] text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 h-[72px] flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3"><div class="w-11 h-11 bg-[#00A8E8] rounded-full flex items-center justify-center font-black text-xl">E</div><div><p class="font-black text-[17px] leading-none">E.H.A.T. SOLUTIONS UG</p><p class="text-[10px] text-sky-300 tracking-widest">ACCOUNTING CONSULTANCY FIRM</p></div></a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="training.html">Training</a><a href="tax.html" class="text-sky-400 font-bold">Tax</a><a href="contact.html">Contact</a><span id="customPagesNav" class="flex gap-6"></span></nav>
+    <a href="tel:+256706642913" class="bg-white/10 px-3 py-2 rounded-full text-sm">📞 0706 642913</a>
+  </div>
+</header>
+<section class="pt-[110px] max-w-7xl mx-auto px-4"><h1 class="text-4xl font-black text-[#0A2F6B]">URA Tax Services</h1><p class="text-slate-500">Tax Management • Tax Audit • Objections • Planning — We handle URA so you focus on business.</p></section>
+<section class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-5">
+<div class="bg-white border p-6 rounded-2xl"><h3 class="font-bold">Monthly Taxes</h3><p class="text-sm text-slate-600 mt-2">PAYE, VAT, Withholding Tax, Local Excise Duty, EFRIS invoicing, NSSF returns.</p></div>
+<div class="bg-white border p-6 rounded-2xl"><h3 class="font-bold">Annual Taxes</h3><p class="text-sm text-slate-600 mt-2">Provisional & Final Income Tax, Rental Tax, URSB Annual Returns, Tax Clearance.</p></div>
+<div class="bg-white border p-6 rounded-2xl"><h3 class="font-bold">URA Disputes</h3><p class="text-sm text-slate-600 mt-2">Tax audit support, Objections & Appeal, Tax planning, Ledger reconciliation.</p></div>
+</section>
+<section class="max-w-7xl mx-auto px-4 pb-12 grid md:grid-cols-2 gap-6">
+<div class="bg-[#0A2F6B] text-white rounded-3xl p-7"><h3 class="font-black text-2xl">URA Tax Calculator — Quick Check</h3><p class="text-sm text-slate-300 mt-1">Estimate your tax before filing</p>
+<div class="space-y-3 mt-5"><input id="calcIncome" type="number" placeholder="Monthly Income / Rent (UGX)" class="w-full p-3 rounded-xl text-slate-800"><select id="calcType" class="w-full p-3 rounded-xl text-slate-800"><option value="rental">Rental Tax (12% over 2.8M)</option><option value="paye">PAYE Estimate</option><option value="vat">VAT 18%</option></select><button onclick="calcTax()" class="w-full bg-[#00A8E8] py-3 rounded-xl font-bold">Calculate</button><p id="calcResult" class="bg-white/10 p-3 rounded-xl font-bold"></p></div></div>
+<div class="bg-white border rounded-3xl p-7"><h3 class="font-black text-xl text-[#0A2F6B]">Request Tax Help</h3><form class="leadForm mt-4 space-y-3"><input required class="fName w-full border p-3 rounded-xl" placeholder="Your Name"><input required class="fPhone w-full border p-3 rounded-xl" placeholder="Phone"><select class="fService w-full border p-3 rounded-xl"><option>VAT Filing</option><option>PAYE</option><option>Rental Tax</option><option>Income Tax</option><option>EFRIS Setup</option><option>URA Objection</option></select><textarea class="fMsg w-full border p-3 rounded-xl" placeholder="Describe your tax issue"></textarea><button class="w-full bg-[#0A2F6B] text-white py-3 rounded-xl font-bold">Get Tax Help →</button><p class="formSuccess hidden bg-green-50 p-3 rounded-xl text-green-700 font-bold text-sm">Received! Redirecting to WhatsApp...</p></form></div>
+</section>
+<footer class="bg-slate-950 text-slate-400 py-8 text-center text-sm">© 2026 EHAT SOLUTIONS • <a href="index.html">Home</a></footer>
+<a href="https://wa.me/256706642913" class="whatsapp-float">💬</a>
+<script src="js/main.js"></script>
+<script>function calcTax(){let inc=parseFloat(document.getElementById('calcIncome').value||0);let t=document.getElementById('calcType').value;let res=0;if(t==='rental'){res=Math.max(0,(inc*12-2800000)*0.12/12)}if(t==='vat'){res=inc*0.18}if(t==='paye'){res=inc>235000?(inc-235000)*0.3+10000:0}document.getElementById('calcResult').innerText='Estimated Tax: UGX '+res.toLocaleString()+' - Final amount confirmed by EHAT consultant.'}</script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+<script src="js/firebase.js"></script>
+</body></html>
