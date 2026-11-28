@@ -1,56 +1,47 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>EHAT Admin - Hidden</title><script src="https://cdn.tailwindcss.com"></script></head>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>EHAT Admin</title><script src="https://cdn.tailwindcss.com"></script></head>
 <body class="bg-slate-100">
 <div id="login" class="min-h-screen bg-[#0A2F6B] flex items-center justify-center p-4"><div class="bg-white rounded-3xl p-8 w-full max-w-md">
 <div class="w-12 h-12 bg-[#00A8E8] rounded-full flex items-center justify-center font-black text-white text-xl">E</div>
 <h1 class="text-2xl font-black text-[#0A2F6B] mt-3">EHAT HIDDEN ADMIN</h1><p class="text-sm text-slate-500">Login: admin@ehat.ug / EHAT2026!</p>
-<input id="email" class="w-full border p-3 rounded-xl mt-5" placeholder="admin@ehat.ug" value="admin@ehat.ug"><input id="pass" type="password" class="w-full border p-3 rounded-xl mt-3" placeholder="Password" value="EHAT2026!">
-<button onclick="doLogin()" class="w-full bg-[#0A2F6B] text-white py-3 rounded-xl mt-4 font-bold">Unlock Dashboard →</button><a href="index.html" class="block text-center text-sky-600 text-sm mt-3">← Back to Website</a></div></div>
+<input id="email" class="w-full border p-3 rounded-xl mt-5" value="admin@ehat.ug"><input id="pass" type="password" class="w-full border p-3 rounded-xl mt-3" value="EHAT2026!">
+<button onclick="doLogin()" class="w-full bg-[#0A2F6B] text-white py-3 rounded-xl mt-4 font-bold">Unlock Dashboard →</button></div></div>
 <div id="dash" class="hidden">
 <header class="bg-[#0A2F6B] text-white p-4 flex justify-between items-center sticky top-0 z-50"><h1 class="font-black">EHAT LIVE EDITOR <span class="bg-green-500 text-xs px-2 py-1 rounded-full">LIVE</span></h1><div class="flex gap-2"><a href="index.html" class="bg-sky-500 px-3 py-1 rounded-full text-sm">View Site</a><button onclick="logout()" class="bg-white/20 px-3 py-1 rounded-full text-sm">Logout</button></div></header>
-<div id="toast" class="hidden fixed top-20 left-1/2 -translate-x-1/2 bg-green-600 text-white px-5 py-2 rounded-full font-bold z-[100] shadow-xl"></div>
+<div id="toast" class="hidden fixed top-20 left-1/2 -translate-x-1/2 bg-green-600 text-white px-5 py-2 rounded-full font-bold z-[100]"></div>
 <div class="max-w-5xl mx-auto p-4 space-y-4">
-  <div class="bg-white p-6 rounded-2xl border-2 border-yellow-300"><h2 class="font-bold text-lg">🎨 Change Logo</h2>
-<p class="text-sm text-slate-500">Upload a new logo, or paste image link. It will change on homepage for everyone.</p>
-<div class="flex items-center gap-4 mt-3">
-<img id="logoPreview" src="" class="w-16 h-16 rounded-full object-cover bg-sky-100 border" style="display:none">
-<div class="w-16 h-16 bg-[#00A8E8] rounded-full flex items-center justify-center font-black text-white text-2xl" id="logoTextPreview">E</div>
-</div>
+
+<!-- LOGO BOX - NEW -->
+<div class="bg-white p-6 rounded-2xl border-2 border-yellow-300"><h2 class="font-bold text-lg">🎨 Change Logo</h2><p class="text-sm text-slate-500">Your current logo is E. Upload new logo here.</p>
+<div class="flex items-center gap-4 mt-3"><img id="logoPreview" class="w-16 h-16 rounded-full object-cover border" style="display:none"><div id="logoTextPreview" class="w-16 h-16 bg-[#00A8E8] rounded-full flex items-center justify-center font-black text-white text-2xl">E</div></div>
 <input type="file" id="logoFile" accept="image/*" class="w-full border p-2 rounded-xl mt-3">
-<input id="logoUrlInput" placeholder="Or paste image link here e.g https://..." class="w-full border p-3 rounded-xl mt-2">
 <button onclick="saveLogo()" class="bg-[#00A8E8] text-white px-6 py-2 rounded-full mt-3 font-bold">💾 Save Logo & Go Live</button>
-<button onclick="removeLogo()" class="bg-slate-200 px-4 py-2 rounded-full mt-3 text-sm">Remove Logo - Back to E</button>
+<button onclick="removeLogo()" class="bg-slate-200 px-4 py-2 rounded-full mt-3 text-sm ml-2">Remove Logo</button>
 </div>
-<div class="bg-white p-6 rounded-2xl border-2 border-sky-200"><h2 class="font-bold text-lg">🏠 Edit Homepage — Goes Live Immediately</h2><label class="text-sm text-slate-500">Main Title</label><input id="heroInput" class="w-full border p-3 rounded-xl mt-1"><label class="text-sm text-slate-500">Subtitle</label><input id="heroSubInput" class="w-full border p-3 rounded-xl mt-2"><button onclick="saveHero()" class="bg-[#0A2F6B] text-white px-6 py-2 rounded-full mt-3 font-bold">💾 Save & Go Live</button></div>
+
+<div class="bg-white p-6 rounded-2xl border-2 border-sky-200"><h2 class="font-bold text-lg">🏠 Edit Homepage</h2><label class="text-sm text-slate-500">Main Title</label><input id="heroInput" class="w-full border p-3 rounded-xl mt-1"><label class="text-sm text-slate-500">Subtitle</label><input id="heroSubInput" class="w-full border p-3 rounded-xl mt-2"><button onclick="saveHero()" class="bg-[#0A2F6B] text-white px-6 py-2 rounded-full mt-3 font-bold">💾 Save & Go Live</button></div>
 <div class="bg-white p-6 rounded-2xl"><h2 class="font-bold text-lg">📋 Services</h2><div id="servicesEdit" class="mt-4 space-y-3"></div><div class="grid md:grid-cols-3 gap-3 mt-5 border-t pt-4"><input id="newTitle" placeholder="New Service Title" class="border p-3 rounded-xl"><input id="newPrice" placeholder="Price" class="border p-3 rounded-xl"><input id="newDesc" placeholder="Description" class="border p-3 rounded-xl"></div><button onclick="addService()" class="bg-[#00A8E8] text-white px-5 py-2 rounded-full mt-3 font-bold">+ Add Service & Go Live</button></div>
-<div class="bg-white p-6 rounded-2xl"><div class="flex justify-between"><h2 class="font-bold text-lg">💬 Messages</h2></div><div id="msgs" class="mt-3 space-y-3"></div></div>
+<div class="bg-white p-6 rounded-2xl"><h2 class="font-bold text-lg">💬 Messages</h2><div id="msgs" class="mt-3 space-y-3"></div></div>
 </div></div>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
 <script>
-const firebaseConfig = { apiKey: "AIzaSyBtfhzjCIeyILn2NpRCQVtCJWXyB5VFyR4", authDomain: "ehatsolutionsug.firebaseapp.com", databaseURL: "https://ehatsolutionsug-default-rtdb.firebaseio.com", projectId: "ehatsolutionsug", storageBucket: "ehatsolutionsug.firebasestorage.app", messagingSenderId: "1057341470352", appId: "1:1057341470352:web:ehatsolutionsug" };
+const firebaseConfig={apiKey:"AIzaSyBtfhzjCIeyILn2NpRCQVtCJWXyB5VFyR4",authDomain:"ehatsolutionsug.firebaseapp.com",databaseURL:"https://ehatsolutionsug-default-rtdb.firebaseio.com",projectId:"ehatsolutionsug",storageBucket:"ehatsolutionsug.firebasestorage.app",messagingSenderId:"1057341470352",appId:"1:1057341470352:web:ehatsolutionsug"};
 firebase.initializeApp(firebaseConfig);
-const ehatDB = firebase.database().ref('ehat_site_v1');
-const defaultServices = [{title:"Bookkeeping",desc:"Daily records",price:"UGX 150k/mo"},{title:"Tax Filing URA",desc:"VAT, PAYE, Income Tax",price:"From UGX 200k"}];
-function doLogin(){
-  let e=document.getElementById('email').value.trim();
-  let p=document.getElementById('pass').value;
-  console.log("Trying",e,p);
-  if(e==='admin@ehat.ug' && p==='EHAT2026!'){
-    localStorage.setItem('ehat_admin','logged');
-    document.getElementById('login').classList.add('hidden');document.getElementById('dash').classList.remove('hidden');loadDashboard();
-  } else alert('Wrong. You typed: '+e+' / '+p+' . Must be admin@ehat.ug / EHAT2026!');
+const ehatDB=firebase.database().ref('ehat_site_v1');
+const defaultServices=[{title:"Bookkeeping",desc:"Daily records",price:"UGX 150k/mo"},{title:"Tax Filing URA",desc:"VAT, PAYE, Income Tax",price:"From UGX 200k"}];
+function doLogin(){let e=document.getElementById('email').value.trim();let p=document.getElementById('pass').value;if(e==='admin@ehat.ug'&&p==='EHAT2026!'){localStorage.setItem('ehat_admin','logged');document.getElementById('login').classList.add('hidden');document.getElementById('dash').classList.remove('hidden');loadDashboard();}else alert('Wrong password');}
+function getData(){let d=JSON.parse(localStorage.getItem('ehat_site_data')||'null');if(!d) d={services:JSON.parse(JSON.stringify(defaultServices)),heroTitle:"Your Numbers, Our Priority",heroSubtitle:"Enhancing the capacity for quality accounting and tax management services in Uganda.",pages:[],logo:""};return d;}
+function saveSiteLive(d){localStorage.setItem('ehat_site_data',JSON.stringify(d));ehatDB.set(d).then(()=>toast('✅ SAVED & LIVE!')).catch(err=>toast('Saved locally'));}
+function saveLogo(){
+  let file=document.getElementById('logoFile').files[0]; if(!file) return alert('First click Choose File and pick your logo image from phone');
+  let reader=new FileReader(); reader.onload=function(e){let d=getData(); d.logo=e.target.result; saveSiteLive(d); document.getElementById('logoPreview').src=d.logo; document.getElementById('logoPreview').style.display='block'; document.getElementById('logoTextPreview').style.display='none';}; reader.readAsDataURL(file);
 }
-function getData(){ let d=JSON.parse(localStorage.getItem('ehat_site_data')||'null'); if(!d) d={services:JSON.parse(JSON.stringify(defaultServices)),heroTitle:"Your Numbers, Our Priority",heroSubtitle:"Enhancing the capacity for quality accounting and tax management services in Uganda.",pages:[]}; if(!d.pages) d.pages=[]; return d; }
-function saveSiteLive(d){ localStorage.setItem('ehat_site_data', JSON.stringify(d)); ehatDB.set(d).then(()=>toast('✅ SAVED & LIVE FOR EVERYONE!')).catch(err=>toast('Saved locally: '+err.message)); }
-function loadDashboard(){
-  ehatDB.on('value', snap=>{ let fb=snap.val(); if(fb){ localStorage.setItem('ehat_site_data', JSON.stringify(fb)); renderDashboard(fb); } else renderDashboard(getData()); });
-  let msgs=JSON.parse(localStorage.getItem('ehat_messages')||'[]');
-  document.getElementById('msgs').innerHTML=msgs.length?msgs.map(m=>`<div class="border p-4 rounded-xl"><b>${m.name}</b><p>${m.message||''}</p></div>`).join(''):'<p class="text-slate-500">No messages yet.</p>';
-}
+function removeLogo(){let d=getData(); d.logo=""; saveSiteLive(d); document.getElementById('logoPreview').style.display='none'; document.getElementById('logoTextPreview').style.display='block';}
+function loadDashboard(){ehatDB.on('value',snap=>{let fb=snap.val(); if(fb){localStorage.setItem('ehat_site_data',JSON.stringify(fb)); renderDashboard(fb);} else renderDashboard(getData());}); let msgs=JSON.parse(localStorage.getItem('ehat_messages')||'[]'); document.getElementById('msgs').innerHTML=msgs.length?msgs.map(m=>`<div class="border p-4 rounded-xl"><b>${m.name}</b><p>${m.message||''}</p></div>`).join(''):'<p class="text-slate-500">No messages yet.</p>';}
 function renderDashboard(d){
-  document.getElementById('heroInput').value=d.heroTitle||'';
-  document.getElementById('heroSubInput').value=d.heroSubtitle||'';
+  if(d.logo){document.getElementById('logoPreview').src=d.logo; document.getElementById('logoPreview').style.display='block'; document.getElementById('logoTextPreview').style.display='none';}
+  document.getElementById('heroInput').value=d.heroTitle||''; document.getElementById('heroSubInput').value=d.heroSubtitle||'';
   document.getElementById('servicesEdit').innerHTML=d.services.map((s,i)=>`<div class="border p-3 rounded-xl flex justify-between gap-3"><div class="flex-1"><input value="${s.title}" onchange="editService(${i},'title',this.value)" class="font-bold w-full border-b"><input value="${s.desc}" onchange="editService(${i},'desc',this.value)" class="text-sm w-full mt-1 border-b"><input value="${s.price}" onchange="editService(${i},'price',this.value)" class="text-sky-600 text-sm w-full"></div><button onclick="deleteService(${i})" class="text-red-500 font-bold">Delete</button></div>`).join('');
 }
 function editService(i,f,v){let d=getData();d.services[i][f]=v;saveSiteLive(d);}
